@@ -9,12 +9,11 @@
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.2",
-    "@zxing/browser": "^0.1.5",
-    "@zxing/library": "^0.21.3",
     "jsbarcode": "^3.12.3",
     "next": "^16.0.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "zxing-wasm": "^3.1.8"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
